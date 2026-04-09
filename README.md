@@ -3,8 +3,7 @@
 Clone the repository using Git:
 
 ```bash
-git clone <your-repository-url>
-cd <repository-folder>
+git clone https://github.com/GuidoBa04/Large-Sclae-optimization-
 ```
 
 ## Usage
